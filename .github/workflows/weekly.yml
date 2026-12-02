@@ -1,7 +1,7 @@
 name: weekly-release
 on:
   schedule:
-    - cron: "0 13 * * 3" # Wednesday 20:00 Thailand time; the site updates on Wednesdays
+    - cron: "0 16 * * 2" # Tuesday 23:00 Thailand time: last run before the Wednesday site update
   workflow_dispatch:
 permissions:
   contents: write

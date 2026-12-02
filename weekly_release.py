@@ -4,10 +4,10 @@
 Each book is labelled comic or novel. Limited/special-only editions are dropped.
 Writes output/release_<week-start>.json (and prints it) and rebuilds output/index.json. Stdlib only.
 
-Cron (the site updates every Wednesday):
-    0 20 * * 3  cd /path/to/weeklyrelease && python3 weekly_release.py >> cron.log 2>&1
+Cron (site updates Wednesdays; run Tuesday night to catch the final version of the week):
+    0 23 * * 2  cd /path/to/weeklyrelease && python3 weekly_release.py >> cron.log 2>&1
 Windows Task Scheduler:
-    schtasks /Create /SC WEEKLY /D WED /ST 20:00 /TN WeeklyRelease /TR "python C:\\...\\weekly_release.py"
+    schtasks /Create /SC WEEKLY /D TUE /ST 23:00 /TN WeeklyRelease /TR "python C:\\...\\weekly_release.py"
 """
 import html
 import json
