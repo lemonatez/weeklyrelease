@@ -1,0 +1,859 @@
+{
+  "source": "https://www.kartoon-discovery.com/sch_cartoon.php",
+  "fetched_at": "2026-12-09T01:30:43+00:00",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-04",
+  "books": [
+    {
+      "date": "2026-11-30",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "ลุงเบิ้มสายแบ๊วกับแมวจรตัวจี๊ด",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "WORST",
+      "title_remark": "New Edition",
+      "volume": 6,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "BE BLUES! ~นักเตะเลือดซามูไร~",
+      "title_remark": "",
+      "volume": 48,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "Black Butler คน[ลึก]ไขปริศนา[ลับ]",
+      "title_remark": "",
+      "volume": 36,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "TO LOVE RU Darkness วุ่นรักยัยต่างดาว ดาร์คเนส",
+      "title_remark": "",
+      "volume": 9,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "Arte",
+      "title_remark": "",
+      "volume": 12,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "Arte",
+      "title_remark": "",
+      "volume": 13,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "Arte",
+      "title_remark": "",
+      "volume": 14,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "EXEcutional มหาสงครามออนไลน์ถล่มจักรวาล Collector's Edition",
+      "title_remark": "",
+      "volume": 23,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "EXEcutional มหาสงครามออนไลน์ถล่มจักรวาล Collector's Edition",
+      "title_remark": "",
+      "volume": 24,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "ยมลแห่งยมโลก",
+      "title_remark": "",
+      "volume": 13,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "รักสุดฟินเลเวล 999 กับยามาดะคุง",
+      "title_remark": "",
+      "volume": 10,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "ELDEN RING เส้นทางสู่พฤกษาทอง",
+      "title_remark": "",
+      "volume": 10,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "Solo Leveling",
+      "title_remark": "",
+      "volume": 25,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "จะรักหรือจะร้าย นายตัวแสบ",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "ร้านสะดวกซักมินาโตะการค้า",
+      "title_remark": "",
+      "volume": 7,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "comic",
+      "title": "ติวลับบทรัก แด่นักบุญหญิง",
+      "title_remark": "",
+      "volume": 7,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "comic",
+      "title": "การล้างแค้นของผู้กล้าสายฮีล",
+      "title_remark": "",
+      "volume": 10,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "comic",
+      "title": "เกิดใหม่ในร่างบอสกลางเกมชะตาขาด -จึงต้องใช้สกิลพิศวาส พิฆาตความตาย-",
+      "title_remark": "",
+      "volume": 9,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "comic",
+      "title": "โรงเรียนมัธยมลงดันฟันแล้วแทง",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "comic",
+      "title": "ลิขิตวิถี H พิชิตยักษ์ ~นักรบสาวผู้เลอโฉมมิอาจปฏิเสธคำขอของนักวางกลยุทธ์~",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "comic",
+      "title": "บันทึกการตอกต่างโลกของราชาฮาเร็ม ตาลุงโคตรเทพไร้คู่เปรียบ ขอเสียบสดไม่สนเผ่าไหน",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "comic",
+      "title": "กอดนี้ไม่ฟรีนะคะ",
+      "title_remark": "",
+      "volume": 9,
+      "final": false,
+      "tags": [
+        "GL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "comic",
+      "title": "ซ่อนเร้น เล่นบทลับ",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [
+        "GL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "First Page",
+      "type": "novel",
+      "title": "เป็น [แฟน] กับ ฝาแฝดทั้งสองคนเลยไหม?",
+      "title_remark": "",
+      "volume": 6,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "",
+      "type": "comic",
+      "title": "สาวออฟฟิศซังกะตาย ขอดูแลรับใช้นางร้ายเป็นเจ้านายในต่างโลก",
+      "title_remark": "",
+      "volume": 5,
+      "final": false,
+      "tags": [
+        "GL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "",
+      "type": "comic",
+      "title": "การล้างแค้นของผู้กล้าสายฮีล",
+      "title_remark": "",
+      "volume": 11,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "",
+      "type": "comic",
+      "title": "เกิดใหม่เป็นไอ้ขุนนางชั่ว เล่น มั่ว ซั่ว นอก บท ด้นสดด้วยพลังเวทสุดเทพ แหกทุกกฎ ขบถทุกอย่าง",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "",
+      "type": "comic",
+      "title": "Blue Archive Comics Anthology",
+      "title_remark": "",
+      "volume": 8,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "",
+      "type": "comic",
+      "title": "เทพธิดาแห่งชัยชนะ : NIKKE สวีต เอนเคานต์",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "อุณหภูมิรักระยะ 200m",
+      "title_remark": "",
+      "volume": 6,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "คืนนี้รอคุณเช่นเคย",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "รักครั้งที่สองนี่แหละดีที่สุด",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "หัวหน้าซากุระไม่เข้าใจลูกน้องเจน Z",
+      "title_remark": "",
+      "volume": 1,
+      "final": true,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "ขอโทษทีที่ผมไม่ใช่นางเอก",
+      "title_remark": "",
+      "volume": 1,
+      "final": true,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "See you later, Mermaid แล้วพบกันใหม่นะ",
+      "title_remark": "",
+      "volume": 1,
+      "final": true,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "เรื่องน่ากลุ้มของเจ้าเหมียวผู้สามารถ",
+      "title_remark": "",
+      "volume": 10,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "โซอารากับบ้านมอนสเตอร์",
+      "title_remark": "",
+      "volume": 5,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "Ultraman",
+      "title_remark": "",
+      "volume": 21,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "Skip and Loafer จังหวะวัยรุ่นว้าวุ่นหัวใจ",
+      "title_remark": "",
+      "volume": 11,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "Gifted คู่สืบอัจฉริยะ",
+      "title_remark": "",
+      "volume": 6,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "แยงกี้คุงกับวิทยาศาสตร์จานเด็ด",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "Bakemonogatari ปกรณัมของเหล่าภูต",
+      "title_remark": "",
+      "volume": 19,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "เพราะสมบูรณ์แบบจนไม่น่ารัก สตรีศักดิ์สิทธิ์จึงถูกถอนหมั้นและขายไปอาณาจักรข้างเคียง",
+      "title_remark": "",
+      "volume": 7,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "โดนคู่หมั้นทิ้งหนีไปกับชู้ แต่กลับมีเจ้าชายมาหลงหัวปักหัวปำ จะให้มาคืนดีเอาป่านนี้ก็คงไม่ละค่ะ",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "นักสืบโตเกียว",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "ก่อนสืบสุดท้าย",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "นับถอยหลังสู่วันที่เราเคียงกัน",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "comic",
+      "title": "ตราบจนวันที่เรายังเคียงกัน",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "novel",
+      "title": "เกิดชาตินี้พี่ต้องเทพ",
+      "title_remark": "",
+      "volume": 23,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-11-30",
+      "publisher": "DEXPRESS",
+      "type": "novel",
+      "title": "เกิดใหม่อยู่นั่นแหละ รำคาญ!",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "GL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "หน้าร้อนที่ฮิคารุจากไป",
+      "title_remark": "",
+      "volume": 9,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "สตรีศักดิ์สิทธิ์เกิดใหม่ แต่ไม่ขอบอกใครนะคะ",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "สองสิงห์อมควันหลังซูเปอร์มาร์เก็ต",
+      "title_remark": "",
+      "volume": 9,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "ทามอนคุง ตอนนี้อยู่โหมดไหน!?",
+      "title_remark": "",
+      "volume": 11,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "คุณดาระ ตำนานยุคเรวะ",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "หนึ่งบุปผาเคียงคู่ผู้ผนึกมาร",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "CLAMP PREMIUM COLLECTION 3rd Series : Magic Knight Rayearth 2",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "CLAMP PREMIUM COLLECTION 3rd Series : Magic Knight Rayearth 2",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "CLAMP PREMIUM COLLECTION 3rd Series : Magic Knight Rayearth 2",
+      "title_remark": "",
+      "volume": 3,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "ฮิราโนะกับคางิอุระ",
+      "title_remark": "",
+      "volume": 6,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "novel",
+      "title": "ขอให้รักเรานี้ได้มีความสุข",
+      "title_remark": "",
+      "volume": 9,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-01",
+      "publisher": "Phoenix",
+      "type": "novel",
+      "title": "รายงานอุบัติการณ์อุโซโนะ ชินิโกะ นิยาย คืนเผลอใจกับเธอผู้ที่ฉันเกลียดที่สุด",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "GL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "Radiation House",
+      "title_remark": "",
+      "volume": 18,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "ผีดูดเลือดบ้านฮิอิรางิ",
+      "title_remark": "",
+      "volume": 5,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "นาคิ นากิ",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "YOZAKURA QUARTET",
+      "title_remark": "",
+      "volume": 31,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "รักแท้หรือแค่เพ้อฝัน",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "นารุคาวะคุงไม่อยากโดนทำให้ร้องไห้",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "เป็นแม่บ้านของเทพอัคคีอยู่ดีๆ รู้ตัวอีกทีกลายเป็นเจ้าสาวสุดรักไปซะแล้ว",
+      "title_remark": "",
+      "volume": 6,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "Revenge Wedding วิวาห์ในรอยรัก",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-02",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "รักแรกของผู้ใหญ่หัดรัก",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-04",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "Fate/Grand Order -turas realta-",
+      "title_remark": "",
+      "volume": 11,
+      "final": false,
+      "tags": [],
+      "remark": "ร้านทั่วไป"
+    },
+    {
+      "date": "2026-12-04",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "หลับฝันดีนะเจ้าหญิงที่ปราสาทจอมมาร",
+      "title_remark": "",
+      "volume": 20,
+      "final": false,
+      "tags": [],
+      "remark": "ร้านทั่วไป"
+    },
+    {
+      "date": "2026-12-04",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "เมื่อผมทนแฟนสาวที่เป็นเพื่อนสมัยเด็กสุดท็อกซิกไม่ไหวเลยประกาศตัดขาด ~แต่พอเริ่มใช้ชีวิตในแบบตัวเอง สาวสวยที่นั่งข้างๆ ดันมาสารภาพรักซะงั้น~",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [],
+      "remark": "ร้านทั่วไป"
+    }
+  ]
+}
