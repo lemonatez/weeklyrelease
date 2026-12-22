@@ -1,0 +1,442 @@
+{
+  "source": "https://www.kartoon-discovery.com/sch_cartoon.php",
+  "fetched_at": "2026-12-22T21:09:49+00:00",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-18",
+  "books": [
+    {
+      "date": "2026-12-14",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "ยอดนักสืบจิ๋วโคนัน ฮันซาวะ ตัวร้ายสุดโหด",
+      "title_remark": "",
+      "volume": 10,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "พยัคฆ์เกือบร้าย 008",
+      "title_remark": "",
+      "volume": 26,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "BE BLUES! ~นักเตะเลือดซามูไร~",
+      "title_remark": "",
+      "volume": 49,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "TO LOVE RU Darkness วุ่นรักยัยต่างดาว ดาร์คเนส",
+      "title_remark": "",
+      "volume": 10,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "KAIJYU No.8 RELAX",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "ชีวิตจริงยิ่งกว่าเกมของนายนักล่ามอนสเตอร์",
+      "title_remark": "",
+      "volume": 15,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "ผีนางร้ายจับคู่สาวซื่อ รื้อคดีใหญ่",
+      "title_remark": "",
+      "volume": 15,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "แกร่งสุดในต่างโลกด้วยสกิลลอบสังหาร ~ผสานศาสตร์เล่นแร่แปรธาตุและสกิลลอบสังหาร~",
+      "title_remark": "",
+      "volume": 8,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "ชีวิตนักผจญภัยของปราชญ์ผู้เริ่มใหม่ในต่างโลก สุดแกร่งด้วยสกิลปรับแต่งเวท",
+      "title_remark": "",
+      "volume": 12,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "หนุ่มน้อยเกิดใหม่เป็นจอมเวทผู้ไร้เทียมทาน",
+      "title_remark": "",
+      "volume": 6,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "ผมชอบสาวอกบึ้มแต่ดันทะลึ่งเกิดใหม่ในโลก BL ซะงั้น",
+      "title_remark": "",
+      "volume": 5,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "My Little Inferno เล่ม 1 -2",
+      "title_remark": "",
+      "volume": 1,
+      "final": true,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "แอบมีใจให้แฟนเพื่อน",
+      "title_remark": "",
+      "volume": 5,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "Cosmetic Playlover หลังเคาน์เตอร์นี้มีรัก",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "รักเงอะงะของมิซากิคุงผู้คลั่งรัก",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "พันธะคู่รักสีเลือด",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "คุณครูก็เป็นหวานใจหนูด้วยนะ",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "คุณครูก็เป็นหวานใจหนูด้วยนะ",
+      "title_remark": "",
+      "volume": 2,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "ให้สายลมโอบใจ เล่ม 6 (Specail Set) ประกายไฟในใจเรา =",
+      "title_remark": "",
+      "volume": 1,
+      "final": true,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-14",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "อัลฟ่า ยากูซ่าผู้คลั่งรัก",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "ขบวนการกำมะลอ",
+      "title_remark": "",
+      "volume": 15,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "รักอลวน คนสลับบ้าน",
+      "title_remark": "",
+      "volume": 22,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "ผู้กล้าหยุดเวลา -ให้เวลาแค่ 3 วัน มันจะไปกู้โลกยังไงไหว-",
+      "title_remark": "",
+      "volume": 7,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "กดกาชามาไม่เกลือ ได้สาวงามมากเหลือสู่ทัพสุดแกร่ง The Comic",
+      "title_remark": "",
+      "volume": 11,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "Hallelujah Baby",
+      "title_remark": "",
+      "volume": 7,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "ชายคนนั้นผู้มาพร้อมเสน่ห์อันเหลือร้าย",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "รักทั้งใจให้คุณนักเขียน",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "รักทั้งใจให้คุณนักเขียน",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "อาบรักสัมผัสใจ",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "อาบรักสัมผัสใจ",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-16",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "อาบรักสัมผัสใจ",
+      "title_remark": "",
+      "volume": 3,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-18",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "MEAHEIM",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-18",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "ก้าวข้ามรักต่างสายพันธุ์",
+      "title_remark": "",
+      "volume": 8,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-18",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "ห้องเรียนเวทย์มนตร์กับคุณแมวดำ",
+      "title_remark": "",
+      "volume": 10,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-18",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "ถึงเธอผู้เปรียบดั่ง \"โมนาลิซ่า\"",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-18",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "วิธีสละเวอร์จิ้น <ครั้งที่ 2> อย่างชาญฉลาด SEASON 2",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-18",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "วิธีสละเวอร์จิ้น <ครั้งที่ 2> อย่างชาญฉลาด SEASON 2",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-18",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "วิธีสละเวอร์จิ้น <ครั้งที่ 2> อย่างชาญฉลาด SEASON 2",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    }
+  ]
+}
