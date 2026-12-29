@@ -1,0 +1,730 @@
+{
+  "source": "https://www.kartoon-discovery.com/sch_cartoon.php",
+  "fetched_at": "2026-12-29T21:57:43+00:00",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-28",
+  "books": [
+    {
+      "date": "2026-12-21",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "ผ่ากฎอลเวง Exhibition ~รวมเรื่องสั้นของ ฟุคุจิ สึบาสะ~ เจ้าหญิงจอมซ่า ยากุซ่าข้ามภพ",
+      "title_remark": "",
+      "volume": 15,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "เมื่อวานเจ๊ทานอะไร?",
+      "title_remark": "",
+      "volume": 25,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "จอมเวทสายผนึก ลุยศึกพิชิตเบื่อ",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "เทมเมอร์ถูกทิ้งกับเด็กหญิงหูแมวสุดแกร่ง",
+      "title_remark": "",
+      "volume": 12,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "องเมียวจิ บุปผาโลหิตพิชิตศึก",
+      "title_remark": "",
+      "volume": 9,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "อาจารย์ครับ! พวกผมจะทำลายล้างโลกแล้วครับ",
+      "title_remark": "",
+      "volume": 10,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "เมื่อวีรบุรุษกับจอมปราชญ์กลับชาติมาครองรัก",
+      "title_remark": "",
+      "volume": 8,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "Kingdom",
+      "title_remark": "",
+      "volume": 77,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "ตั้งแต่วันนี้จะเป็น \"ซิตี้ฮันเตอร์\"",
+      "title_remark": "",
+      "volume": 17,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "CITY HUNTER ซิตี้ฮันเตอร์ Complete Edition ฉบับพิมพ์ใหม่",
+      "title_remark": "",
+      "volume": 25,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "CITY HUNTER ซิตี้ฮันเตอร์ Complete Edition ฉบับพิมพ์ใหม่",
+      "title_remark": "",
+      "volume": 26,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "PSYREN ฉบับพิมพ์ใหม่ เล่ม 9-10 Toshiaki Iwashiro 195 บาท EXEcutional มหาสงครามออนไลน์ถล่มจักรวาล Collector's Edition",
+      "title_remark": "",
+      "volume": 25,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "SIC",
+      "type": "comic",
+      "title": "PSYREN ฉบับพิมพ์ใหม่ เล่ม 9-10 Toshiaki Iwashiro 195 บาท EXEcutional มหาสงครามออนไลน์ถล่มจักรวาล Collector's Edition",
+      "title_remark": "",
+      "volume": 26,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "แอบมีใจให้แฟนเพื่อน",
+      "title_remark": "",
+      "volume": 5,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Phoenix",
+      "type": "comic",
+      "title": "Cosmetic Playlover หลังเคาน์เตอร์นี้มีรัก",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "สาวดอกไม้กับนายพยัคฆ์ ~เจ้าสาวสุดรักของราชาพยัคฆ์ ภาคแยก~",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "เมื่อฉันเริ่มเลี้ยงท่านประธานรูปหล่อ",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "เมื่อฉันเริ่มเลี้ยงท่านประธานรูปหล่อ",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "เมื่อฉันเริ่มเลี้ยงท่านประธานรูปหล่อ",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "เมื่อฉันเริ่มเลี้ยงท่านประธานรูปหล่อ",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "เมื่อฉันเริ่มเลี้ยงท่านประธานรูปหล่อ",
+      "title_remark": "",
+      "volume": 5,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Tama",
+      "type": "comic",
+      "title": "คุณหนูตัวร้ายต้องโทษ ถึงครากลับมาเป็นนางมารสมบูรณ์แบบ @Comic",
+      "title_remark": "",
+      "volume": 8,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Tama",
+      "type": "comic",
+      "title": "นักวาดวัยใส สาย 18+",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Tama",
+      "type": "comic",
+      "title": "นางเอก? สตรีศักดิ์สิทธิ์? โนๆ เมดครบวงจรรับจบทุกงานค่า (ภูมิใจ)! @Comic",
+      "title_remark": "",
+      "volume": 8,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Tama",
+      "type": "comic",
+      "title": "ชีวิตบัดซบแท้ สาวชาวบ้านอย่างฉัน โดนผู้กล้ากู้โลกตามสตอล์กเกอร์",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Tama",
+      "type": "comic",
+      "title": "บทเรียนรักละลายใจ No.1 เมื่อเจ้านายสุดเฮี้ยบของฉันเป็น (อดีต) โฮสต์!?",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Tama",
+      "type": "comic",
+      "title": "บทเรียนรักละลายใจ No.1 เมื่อเจ้านายสุดเฮี้ยบของฉันเป็น (อดีต) โฮสต์!?",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Animag",
+      "type": "comic",
+      "title": "Goblin Slayer!",
+      "title_remark": "",
+      "volume": 15,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Animag",
+      "type": "comic",
+      "title": "หลังโดนไล่ออกจากโรงงานนรก ฉันก็โดนตกไปเป็นจอมเวทราชสำนัก",
+      "title_remark": "",
+      "volume": 5,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Animag",
+      "type": "comic",
+      "title": "ปลูกรักภักดีนิรันดร์",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Animag",
+      "type": "comic",
+      "title": "อุ่นไอรักใต้ลมทะเล",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Animag",
+      "type": "comic",
+      "title": "ฮาสึกิคุง กับ มิเกะคุง",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-21",
+      "publisher": "Burapat",
+      "type": "comic",
+      "title": "เทพมารสะท้านภพ ตำนานกระบี่คลุมวรุณ",
+      "title_remark": "",
+      "volume": 6,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "NED",
+      "type": "comic",
+      "title": "Mujina Into The Deep",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "NED",
+      "type": "comic",
+      "title": "JOJO ล่าข้ามศตวรรษ ภาค 6: ศิลาสมุทร Big Book",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "NED",
+      "type": "comic",
+      "title": "พรหมลิขิตดุจดั่งลิขิตให้เรารักกันทุกคราไป",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "NED",
+      "type": "comic",
+      "title": "เมื่อยักษ์อย่างข้าก็ยังตกหลุมรัก",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "NED",
+      "type": "comic",
+      "title": "สกุณาเพรียกหา วสันต์แห่งรัก",
+      "title_remark": "New Edition",
+      "volume": 1,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "หน้ากากเดนนรก arrive",
+      "title_remark": "",
+      "volume": 5,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "เด็กใหม่แสนซื่อ รุกหนักขั้นสุด",
+      "title_remark": "",
+      "volume": 16,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "เด็กใหม่แสนซื่อ รุกหนักขั้นสุด",
+      "title_remark": "",
+      "volume": 17,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "Dog Matic",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "Dog Matic",
+      "title_remark": "",
+      "volume": 2,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "คุณหนูคลั่งแผลกับผู้ดูแลสุดแกร่ง",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "คืนนี้รอคุณเช่นเคย",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "รักวัยรุ่น ว้าวุ่นใจ HEAVY ROTATION",
+      "title_remark": "",
+      "volume": 18,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "HARUMEI วัยรุ่นวุ่นรัก",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "หมาป่าหลงรักจันทรา",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "Happy Birthday จิโตเสะคุง",
+      "title_remark": "",
+      "volume": 1,
+      "final": true,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Bongkoch",
+      "type": "comic",
+      "title": "รักครั้งที่สองนี่แหละดีที่สุด",
+      "title_remark": "",
+      "volume": 2,
+      "final": false,
+      "tags": [
+        "BL"
+      ],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Zenshu",
+      "type": "comic",
+      "title": "ขงเบ้ง เจาะเวลามาปั้นดาว",
+      "title_remark": "",
+      "volume": 16,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Zenshu",
+      "type": "comic",
+      "title": "บุตรีมาร์คกราฟวางแผนร้ายยังไงให้เจ้าชายมาตกหลุมรัก",
+      "title_remark": "",
+      "volume": 4,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Zenshu",
+      "type": "comic",
+      "title": "Dungeon Busters ~มีดันเจี้ยนปรากฎที่สวนหลังบ้าน คุณลุงวัยกลางคนจึงต้องกู้โลก~",
+      "title_remark": "",
+      "volume": 5,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Zenshu",
+      "type": "comic",
+      "title": "Karneval ล่าทรชน",
+      "title_remark": "",
+      "volume": 20,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-23",
+      "publisher": "Zenshu",
+      "type": "comic",
+      "title": "หลงรักสุดหัวใจคุณทนายผมดำ",
+      "title_remark": "",
+      "volume": 3,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-25",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "รุ่นพี่โนอาเป็นเพื่อนผมครับ",
+      "title_remark": "",
+      "volume": 6,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-25",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "เพลงรักมนุษย์ค้างคาว",
+      "title_remark": "",
+      "volume": 20,
+      "final": true,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-25",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "เพลงรักมนุษย์ค้างคาว -ภาคแดนสวรรค์-",
+      "title_remark": "",
+      "volume": 1,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-25",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "เพลงรักมนุษย์ค้างคาว เล่ม 20 (เล่มจบ) + เพลงรักมนุษย์ค้างคาว -ภาคแดนสวรรค์- (Set) เซนต์เซย์ย่า Next Dimension จ้าวนรกฮาเดส",
+      "title_remark": "",
+      "volume": 16,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-25",
+      "publisher": "Luckpim",
+      "type": "comic",
+      "title": "เซนต์เซย์ย่า Next Dimension จ้าวนรกฮาเดส เล่ม 16 (เล่มจบ)(Set) มอบรักให้ล้นใจ",
+      "title_remark": "",
+      "volume": 6,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-28",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "WORST",
+      "title_remark": "New Edition",
+      "volume": 7,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-28",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "ยอดกุ๊กแดนมังกร! ภาค พิชิตฉงชิ่ง",
+      "title_remark": "",
+      "volume": 19,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-28",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "DEAR BOYS ACT4",
+      "title_remark": "",
+      "volume": 18,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    },
+    {
+      "date": "2026-12-28",
+      "publisher": "VBK",
+      "type": "comic",
+      "title": "บากิ จอมประจัญบาน ฉบับพิมพ์ใหม่",
+      "title_remark": "",
+      "volume": 24,
+      "final": false,
+      "tags": [],
+      "remark": ""
+    }
+  ]
+}
